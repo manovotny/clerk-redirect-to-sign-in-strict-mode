@@ -9,7 +9,8 @@
     "lint": "oxlint",
     "preview": "vite preview",
     "repro": "node e2e/repro.mjs",
-    "repro:known-device": "node e2e/known-device.mjs"
+    "repro:known-device": "node e2e/known-device.mjs",
+    "history": "node e2e/history.mjs"
   },
   "dependencies": {
     "@clerk/react": "^6.19.7",

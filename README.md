@@ -25,6 +25,7 @@ npm run repro                       # StrictMode + router props: bug
 STRICT=0 npm run repro              # no StrictMode: lands on /feed
 ROUTER=0 npm run repro              # no routerPush/routerReplace: lands on /feed
 npm run repro:known-device          # trusted device, no Client Trust step: still bugs
+npm run history                     # history entries the redirect adds (StrictMode double redirect adds an extra one)
 ```
 
 Seen first in Firegoat run `clerk-dev-7b66a6bf`, where it surfaced at the Client Trust code step. Client Trust isn't required: `repro:known-device` gets the same result.
